@@ -1,5 +1,5 @@
 ## Welcome :) 👋
-Hi! I'm Belle, a sophomore CS and Public Policy major at Wellesley College! I love learning and making things :)
+Hi! I'm Belle, a senior CS and Public Policy major at Wellesley College! I love learning and making things :)
 
 #### 👀 Currently, I'm...
 - Using python to create a real-time news-aware auditing pipeline to collect political posts across TikTok, Facebook, Instagram, and YouTube (Repo is private as we're writing a paper!)
